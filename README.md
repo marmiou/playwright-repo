@@ -312,7 +312,7 @@ yarn prettier --write .
 
 ## Test Reporting
 
-The Playwright configuration enables the HTML reporter and Allure Playwright reporter.
+The Playwright configuration enables the HTML reporter and Allure Playwright reporter. See the [CI report verification record](docs/quality-engineering/ci-report-verification.md) for the inspected artifacts and public Pages status.
 
 - Playwright HTML report data is written to `playwright-report/`.
 - Allure result files are written to `allure-results/`.
